@@ -13,6 +13,10 @@ build/unlzexe: unlzexe.c
 	@mkdir -p build
 	$(CC) $(CFLAGS) -o $@ unlzexe.c
 
+build/upackexe: upackexe.c
+	@mkdir -p build
+	$(CC) $(CFLAGS) -o $@ upackexe.c
+
 build/exepack.h: exepack.asm
 	@mkdir -p build
 	nasm -f bin -o build/exepack.bin $<
