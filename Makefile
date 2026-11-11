@@ -9,6 +9,10 @@ build/comtoexe: comtoexe.c
 	@mkdir -p build
 	$(CC) $(CFLAGS) -o $@ comtoexe.c
 
+build/unlzexe: unlzexe.c
+	@mkdir -p build
+	$(CC) $(CFLAGS) -o $@ unlzexe.c
+
 build/exepack.h: exepack.asm
 	@mkdir -p build
 	nasm -f bin -o build/exepack.bin $<
